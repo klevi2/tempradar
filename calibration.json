@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-02T14:05Z",
+ "updated": "2026-12-03T11:59Z",
  "first_date": null,
  "last_date": null,
  "days": 0,
- "pending": 0,
+ "pending": 8,
  "min_cases": 20,
  "groups": {
   "all": {
