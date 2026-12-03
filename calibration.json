@@ -1,25 +1,28 @@
 {
  "version": 1,
- "updated": "2026-12-03T11:59Z",
- "first_date": null,
- "last_date": null,
- "days": 0,
- "pending": 8,
+ "updated": "2026-12-03T18:26Z",
+ "first_date": "2026-12-03",
+ "last_date": "2026-12-03",
+ "days": 1,
+ "pending": 15,
  "min_cases": 20,
  "groups": {
   "all": {
-   "forecasts": 0,
+   "forecasts": 1,
    "bins": [
     {
      "range": [
       0.0,
       0.1
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.087,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -27,11 +30,14 @@
       0.1,
       0.2
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.1366,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -51,11 +57,14 @@
       0.3,
       0.4
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.3354,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -63,11 +72,14 @@
       0.4,
       0.5
      ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "cases": 1,
+     "hits": 1,
+     "predicted": 0.441,
+     "observed": 1.0,
+     "observed_95": [
+      0.2065,
+      1.0
+     ],
      "enough": false
     },
     {
@@ -131,32 +143,41 @@
      "enough": false
     }
    ],
-   "brier": null,
+   "brier": 0.4512,
    "top1": {
-    "predicted": null,
-    "hit_rate": null,
-    "hits": 0
+    "predicted": 0.441,
+    "hit_rate": 1.0,
+    "hits": 1
    },
    "top3": {
-    "predicted": null,
-    "hit_rate": null,
-    "hits": 0
+    "predicted": 0.913,
+    "hit_rate": 1.0,
+    "hits": 1
    },
-   "consensus_error": {}
+   "consensus_error": {
+    "C": {
+     "n": 1,
+     "bias": -0.2,
+     "mae": 0.2
+    }
+   }
   },
   "morning": {
-   "forecasts": 0,
+   "forecasts": 1,
    "bins": [
     {
      "range": [
       0.0,
       0.1
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.087,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -164,11 +185,14 @@
       0.1,
       0.2
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.1366,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -188,11 +212,14 @@
       0.3,
       0.4
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.3354,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -200,11 +227,14 @@
       0.4,
       0.5
      ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "cases": 1,
+     "hits": 1,
+     "predicted": 0.441,
+     "observed": 1.0,
+     "observed_95": [
+      0.2065,
+      1.0
+     ],
      "enough": false
     },
     {
@@ -268,18 +298,24 @@
      "enough": false
     }
    ],
-   "brier": null,
+   "brier": 0.4512,
    "top1": {
-    "predicted": null,
-    "hit_rate": null,
-    "hits": 0
+    "predicted": 0.441,
+    "hit_rate": 1.0,
+    "hits": 1
    },
    "top3": {
-    "predicted": null,
-    "hit_rate": null,
-    "hits": 0
+    "predicted": 0.913,
+    "hit_rate": 1.0,
+    "hits": 1
    },
-   "consensus_error": {}
+   "consensus_error": {
+    "C": {
+     "n": 1,
+     "bias": -0.2,
+     "mae": 0.2
+    }
+   }
   },
   "noon": {
    "forecasts": 0,
@@ -556,5 +592,13 @@
    "consensus_error": {}
   }
  },
- "stations": {}
+ "stations": {
+  "rksi": {
+   "unit": "C",
+   "forecasts": 1,
+   "top1_hits": 1,
+   "bias": -0.2,
+   "mae": 0.2
+  }
+ }
 }

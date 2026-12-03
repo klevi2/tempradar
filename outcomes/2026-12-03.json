@@ -1,0 +1,10 @@
+{
+ "rksi": {
+  "c": 12,
+  "raw": "METAR RKSI 022000Z 27004KT 200V310 5000 BR FEW006 BKN040 OVC080 12/12 Q1017 NOSIG",
+  "reports": 48,
+  "tenths": false,
+  "time": "2026-12-02T20:00Z",
+  "value": 12
+ }
+}
