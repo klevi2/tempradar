@@ -1,0 +1,334 @@
+{
+ "version": 1,
+ "slot": "noon",
+ "date": "2026-12-04",
+ "posted_at": "2026-12-03T15:03:37Z",
+ "stations": [
+  {
+   "id": "katl",
+   "icao": "KATL",
+   "unit": "F",
+   "tz": "America/New_York",
+   "width": 2,
+   "parity": "even",
+   "consensus": 67.4,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 62,
+     "count": 3,
+     "p": 0.018633540372670808
+    },
+    {
+     "start": 64,
+     "count": 17,
+     "p": 0.10559006211180125
+    },
+    {
+     "start": 66,
+     "count": 48,
+     "p": 0.2981366459627329
+    },
+    {
+     "start": 68,
+     "count": 32,
+     "p": 0.19875776397515527
+    },
+    {
+     "start": 70,
+     "count": 37,
+     "p": 0.22981366459627328
+    },
+    {
+     "start": 72,
+     "count": 17,
+     "p": 0.10559006211180125
+    },
+    {
+     "start": 74,
+     "count": 6,
+     "p": 0.037267080745341616
+    },
+    {
+     "start": 76,
+     "count": 1,
+     "p": 0.006211180124223602
+    }
+   ]
+  },
+  {
+   "id": "kord",
+   "icao": "KORD",
+   "unit": "F",
+   "tz": "America/Chicago",
+   "width": 2,
+   "parity": "even",
+   "consensus": 56.1,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 52,
+     "count": 3,
+     "p": 0.018633540372670808
+    },
+    {
+     "start": 54,
+     "count": 30,
+     "p": 0.18633540372670807
+    },
+    {
+     "start": 56,
+     "count": 62,
+     "p": 0.38509316770186336
+    },
+    {
+     "start": 58,
+     "count": 48,
+     "p": 0.2981366459627329
+    },
+    {
+     "start": 60,
+     "count": 16,
+     "p": 0.09937888198757763
+    },
+    {
+     "start": 62,
+     "count": 2,
+     "p": 0.012422360248447204
+    }
+   ]
+  },
+  {
+   "id": "kdal",
+   "icao": "KDAL",
+   "unit": "F",
+   "tz": "America/Chicago",
+   "width": 2,
+   "parity": "even",
+   "consensus": 71.3,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 64,
+     "count": 3,
+     "p": 0.018633540372670808
+    },
+    {
+     "start": 66,
+     "count": 6,
+     "p": 0.037267080745341616
+    },
+    {
+     "start": 68,
+     "count": 13,
+     "p": 0.08074534161490683
+    },
+    {
+     "start": 70,
+     "count": 30,
+     "p": 0.18633540372670807
+    },
+    {
+     "start": 72,
+     "count": 49,
+     "p": 0.30434782608695654
+    },
+    {
+     "start": 74,
+     "count": 33,
+     "p": 0.20496894409937888
+    },
+    {
+     "start": 76,
+     "count": 23,
+     "p": 0.14285714285714285
+    },
+    {
+     "start": 78,
+     "count": 4,
+     "p": 0.024844720496894408
+    }
+   ]
+  },
+  {
+   "id": "eglc",
+   "icao": "EGLC",
+   "unit": "C",
+   "tz": "Europe/London",
+   "width": 1,
+   "parity": "even",
+   "consensus": 11.6,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 10,
+     "count": 20,
+     "p": 0.12422360248447205
+    },
+    {
+     "start": 11,
+     "count": 65,
+     "p": 0.40372670807453415
+    },
+    {
+     "start": 12,
+     "count": 74,
+     "p": 0.45962732919254656
+    },
+    {
+     "start": 13,
+     "count": 2,
+     "p": 0.012422360248447204
+    }
+   ]
+  },
+  {
+   "id": "kmia",
+   "icao": "KMIA",
+   "unit": "F",
+   "tz": "America/New_York",
+   "width": 2,
+   "parity": "even",
+   "consensus": 83.3,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 80,
+     "count": 5,
+     "p": 0.031055900621118012
+    },
+    {
+     "start": 82,
+     "count": 99,
+     "p": 0.6149068322981367
+    },
+    {
+     "start": 84,
+     "count": 37,
+     "p": 0.22981366459627328
+    },
+    {
+     "start": 86,
+     "count": 14,
+     "p": 0.08695652173913043
+    },
+    {
+     "start": 88,
+     "count": 6,
+     "p": 0.037267080745341616
+    }
+   ]
+  },
+  {
+   "id": "klga",
+   "icao": "KLGA",
+   "unit": "F",
+   "tz": "America/New_York",
+   "width": 2,
+   "parity": "even",
+   "consensus": 55.7,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 52,
+     "count": 12,
+     "p": 0.07453416149068323
+    },
+    {
+     "start": 54,
+     "count": 75,
+     "p": 0.4658385093167702
+    },
+    {
+     "start": 56,
+     "count": 58,
+     "p": 0.36024844720496896
+    },
+    {
+     "start": 58,
+     "count": 15,
+     "p": 0.09316770186335403
+    },
+    {
+     "start": 62,
+     "count": 1,
+     "p": 0.006211180124223602
+    }
+   ]
+  },
+  {
+   "id": "rksi",
+   "icao": "RKSI",
+   "unit": "C",
+   "tz": "Asia/Seoul",
+   "width": 1,
+   "parity": "even",
+   "consensus": 9.9,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 8,
+     "count": 4,
+     "p": 0.024844720496894408
+    },
+    {
+     "start": 9,
+     "count": 55,
+     "p": 0.3416149068322981
+    },
+    {
+     "start": 10,
+     "count": 77,
+     "p": 0.4782608695652174
+    },
+    {
+     "start": 11,
+     "count": 25,
+     "p": 0.15527950310559005
+    }
+   ]
+  },
+  {
+   "id": "cyyz",
+   "icao": "CYYZ",
+   "unit": "C",
+   "tz": "America/Toronto",
+   "width": 1,
+   "parity": "even",
+   "consensus": 9.7,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 7,
+     "count": 7,
+     "p": 0.043478260869565216
+    },
+    {
+     "start": 8,
+     "count": 50,
+     "p": 0.3105590062111801
+    },
+    {
+     "start": 9,
+     "count": 37,
+     "p": 0.22981366459627328
+    },
+    {
+     "start": 10,
+     "count": 38,
+     "p": 0.2360248447204969
+    },
+    {
+     "start": 11,
+     "count": 25,
+     "p": 0.15527950310559005
+    },
+    {
+     "start": 12,
+     "count": 4,
+     "p": 0.024844720496894408
+    }
+   ]
+  }
+ ]
+}
