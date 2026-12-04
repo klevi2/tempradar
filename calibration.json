@@ -1,42 +1,42 @@
 {
  "version": 1,
- "updated": "2026-12-03T18:26Z",
+ "updated": "2026-12-04T18:18Z",
  "first_date": "2026-12-03",
- "last_date": "2026-12-03",
- "days": 1,
- "pending": 15,
+ "last_date": "2026-12-04",
+ "days": 2,
+ "pending": 7,
  "min_cases": 20,
  "groups": {
   "all": {
-   "forecasts": 1,
+   "forecasts": 9,
    "bins": [
     {
      "range": [
       0.0,
       0.1
      ],
-     "cases": 1,
-     "hits": 0,
-     "predicted": 0.087,
-     "observed": 0.0,
+     "cases": 23,
+     "hits": 5,
+     "predicted": 0.0378,
+     "observed": 0.2174,
      "observed_95": [
-      0.0,
-      0.7935
+      0.0966,
+      0.419
      ],
-     "enough": false
+     "enough": true
     },
     {
      "range": [
       0.1,
       0.2
      ],
-     "cases": 1,
-     "hits": 0,
-     "predicted": 0.1366,
-     "observed": 0.0,
+     "cases": 9,
+     "hits": 1,
+     "predicted": 0.1511,
+     "observed": 0.1111,
      "observed_95": [
-      0.0,
-      0.7935
+      0.0199,
+      0.435
      ],
      "enough": false
     },
@@ -45,11 +45,14 @@
       0.2,
       0.3
      ],
-     "cases": 0,
+     "cases": 5,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.2534,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.4345
+     ],
      "enough": false
     },
     {
@@ -57,9 +60,39 @@
       0.3,
       0.4
      ],
+     "cases": 6,
+     "hits": 0,
+     "predicted": 0.3458,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.3903
+     ],
+     "enough": false
+    },
+    {
+     "range": [
+      0.4,
+      0.5
+     ],
+     "cases": 5,
+     "hits": 3,
+     "predicted": 0.4609,
+     "observed": 0.6,
+     "observed_95": [
+      0.2307,
+      0.8824
+     ],
+     "enough": false
+    },
+    {
+     "range": [
+      0.5,
+      0.6
+     ],
      "cases": 1,
      "hits": 0,
-     "predicted": 0.3354,
+     "predicted": 0.5031,
      "observed": 0.0,
      "observed_95": [
       0.0,
@@ -69,41 +102,17 @@
     },
     {
      "range": [
-      0.4,
-      0.5
-     ],
-     "cases": 1,
-     "hits": 1,
-     "predicted": 0.441,
-     "observed": 1.0,
-     "observed_95": [
-      0.2065,
-      1.0
-     ],
-     "enough": false
-    },
-    {
-     "range": [
-      0.5,
-      0.6
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    },
-    {
-     "range": [
       0.6,
       0.7
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.6211,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -143,26 +152,200 @@
      "enough": false
     }
    ],
-   "brier": 0.4512,
+   "brier": 0.9518,
    "top1": {
-    "predicted": 0.441,
-    "hit_rate": 1.0,
-    "hits": 1
+    "predicted": 0.4534,
+    "hit_rate": 0.3333,
+    "hits": 3
    },
    "top3": {
-    "predicted": 0.913,
-    "hit_rate": 1.0,
-    "hits": 1
+    "predicted": 0.8916,
+    "hit_rate": 0.6667,
+    "hits": 6
    },
    "consensus_error": {
+    "F": {
+     "n": 5,
+     "bias": 1.32,
+     "mae": 2.68
+    },
     "C": {
-     "n": 1,
-     "bias": -0.2,
-     "mae": 0.2
+     "n": 4,
+     "bias": 1.07,
+     "mae": 1.17
     }
    }
   },
   "morning": {
+   "forecasts": 8,
+   "bins": [
+    {
+     "range": [
+      0.0,
+      0.1
+     ],
+     "cases": 22,
+     "hits": 5,
+     "predicted": 0.0384,
+     "observed": 0.2273,
+     "observed_95": [
+      0.1012,
+      0.4344
+     ],
+     "enough": true
+    },
+    {
+     "range": [
+      0.1,
+      0.2
+     ],
+     "cases": 8,
+     "hits": 0,
+     "predicted": 0.1506,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.3244
+     ],
+     "enough": false
+    },
+    {
+     "range": [
+      0.2,
+      0.3
+     ],
+     "cases": 5,
+     "hits": 0,
+     "predicted": 0.2534,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.4345
+     ],
+     "enough": false
+    },
+    {
+     "range": [
+      0.3,
+      0.4
+     ],
+     "cases": 5,
+     "hits": 0,
+     "predicted": 0.3466,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.4345
+     ],
+     "enough": false
+    },
+    {
+     "range": [
+      0.4,
+      0.5
+     ],
+     "cases": 4,
+     "hits": 3,
+     "predicted": 0.4565,
+     "observed": 0.75,
+     "observed_95": [
+      0.3006,
+      0.9544
+     ],
+     "enough": false
+    },
+    {
+     "range": [
+      0.5,
+      0.6
+     ],
+     "cases": 1,
+     "hits": 0,
+     "predicted": 0.5031,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
+     "enough": false
+    },
+    {
+     "range": [
+      0.6,
+      0.7
+     ],
+     "cases": 1,
+     "hits": 0,
+     "predicted": 0.6211,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
+     "enough": false
+    },
+    {
+     "range": [
+      0.7,
+      0.8
+     ],
+     "cases": 0,
+     "hits": 0,
+     "predicted": null,
+     "observed": null,
+     "observed_95": null,
+     "enough": false
+    },
+    {
+     "range": [
+      0.8,
+      0.9
+     ],
+     "cases": 0,
+     "hits": 0,
+     "predicted": null,
+     "observed": null,
+     "observed_95": null,
+     "enough": false
+    },
+    {
+     "range": [
+      0.9,
+      1.0
+     ],
+     "cases": 0,
+     "hits": 0,
+     "predicted": null,
+     "observed": null,
+     "observed_95": null,
+     "enough": false
+    }
+   ],
+   "brier": 0.9383,
+   "top1": {
+    "predicted": 0.4503,
+    "hit_rate": 0.375,
+    "hits": 3
+   },
+   "top3": {
+    "predicted": 0.8812,
+    "hit_rate": 0.625,
+    "hits": 5
+   },
+   "consensus_error": {
+    "F": {
+     "n": 5,
+     "bias": 1.32,
+     "mae": 2.68
+    },
+    "C": {
+     "n": 3,
+     "bias": 1.07,
+     "mae": 1.2
+    }
+   }
+  },
+  "noon": {
    "forecasts": 1,
    "bins": [
     {
@@ -172,7 +355,7 @@
      ],
      "cases": 1,
      "hits": 0,
-     "predicted": 0.087,
+     "predicted": 0.0248,
      "observed": 0.0,
      "observed_95": [
       0.0,
@@ -186,50 +369,8 @@
       0.2
      ],
      "cases": 1,
-     "hits": 0,
-     "predicted": 0.1366,
-     "observed": 0.0,
-     "observed_95": [
-      0.0,
-      0.7935
-     ],
-     "enough": false
-    },
-    {
-     "range": [
-      0.2,
-      0.3
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    },
-    {
-     "range": [
-      0.3,
-      0.4
-     ],
-     "cases": 1,
-     "hits": 0,
-     "predicted": 0.3354,
-     "observed": 0.0,
-     "observed_95": [
-      0.0,
-      0.7935
-     ],
-     "enough": false
-    },
-    {
-     "range": [
-      0.4,
-      0.5
-     ],
-     "cases": 1,
      "hits": 1,
-     "predicted": 0.441,
+     "predicted": 0.1553,
      "observed": 1.0,
      "observed_95": [
       0.2065,
@@ -239,113 +380,6 @@
     },
     {
      "range": [
-      0.5,
-      0.6
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    },
-    {
-     "range": [
-      0.6,
-      0.7
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    },
-    {
-     "range": [
-      0.7,
-      0.8
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    },
-    {
-     "range": [
-      0.8,
-      0.9
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    },
-    {
-     "range": [
-      0.9,
-      1.0
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    }
-   ],
-   "brier": 0.4512,
-   "top1": {
-    "predicted": 0.441,
-    "hit_rate": 1.0,
-    "hits": 1
-   },
-   "top3": {
-    "predicted": 0.913,
-    "hit_rate": 1.0,
-    "hits": 1
-   },
-   "consensus_error": {
-    "C": {
-     "n": 1,
-     "bias": -0.2,
-     "mae": 0.2
-    }
-   }
-  },
-  "noon": {
-   "forecasts": 0,
-   "bins": [
-    {
-     "range": [
-      0.0,
-      0.1
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    },
-    {
-     "range": [
-      0.1,
-      0.2
-     ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
-     "enough": false
-    },
-    {
-     "range": [
       0.2,
       0.3
      ],
@@ -361,11 +395,14 @@
       0.3,
       0.4
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.3416,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -373,11 +410,14 @@
       0.4,
       0.5
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.4783,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -441,18 +481,24 @@
      "enough": false
     }
    ],
-   "brier": null,
+   "brier": 1.0596,
    "top1": {
-    "predicted": null,
-    "hit_rate": null,
+    "predicted": 0.4783,
+    "hit_rate": 0.0,
     "hits": 0
    },
    "top3": {
-    "predicted": null,
-    "hit_rate": null,
-    "hits": 0
+    "predicted": 0.9752,
+    "hit_rate": 1.0,
+    "hits": 1
    },
-   "consensus_error": {}
+   "consensus_error": {
+    "C": {
+     "n": 1,
+     "bias": 1.1,
+     "mae": 1.1
+    }
+   }
   },
   "evening": {
    "forecasts": 0,
@@ -593,12 +639,61 @@
   }
  },
  "stations": {
-  "rksi": {
+  "cyyz": {
+   "unit": "C",
+   "forecasts": 1,
+   "top1_hits": 0,
+   "bias": 3.2,
+   "mae": 3.2
+  },
+  "eglc": {
    "unit": "C",
    "forecasts": 1,
    "top1_hits": 1,
-   "bias": -0.2,
+   "bias": 0.2,
    "mae": 0.2
+  },
+  "katl": {
+   "unit": "F",
+   "forecasts": 1,
+   "top1_hits": 1,
+   "bias": 1.6,
+   "mae": 1.6
+  },
+  "kdal": {
+   "unit": "F",
+   "forecasts": 1,
+   "top1_hits": 0,
+   "bias": -3.4,
+   "mae": 3.4
+  },
+  "klga": {
+   "unit": "F",
+   "forecasts": 1,
+   "top1_hits": 0,
+   "bias": 2.7,
+   "mae": 2.7
+  },
+  "kmia": {
+   "unit": "F",
+   "forecasts": 1,
+   "top1_hits": 0,
+   "bias": 2.7,
+   "mae": 2.7
+  },
+  "kord": {
+   "unit": "F",
+   "forecasts": 1,
+   "top1_hits": 0,
+   "bias": 3.0,
+   "mae": 3.0
+  },
+  "rksi": {
+   "unit": "C",
+   "forecasts": 2,
+   "top1_hits": 1,
+   "bias": 0.45,
+   "mae": 0.65
   }
  }
 }

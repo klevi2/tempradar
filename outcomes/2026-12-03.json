@@ -1,4 +1,60 @@
 {
+ "cyyz": {
+  "c": 15,
+  "raw": "METAR CYYZ 031800Z 24010G17KT 200V260 15SM SCT025 BKN230 15/08 A2998 RMK SC4CI3 SLP159",
+  "reports": 24,
+  "tenths": false,
+  "time": "2026-12-03T18:00Z",
+  "value": 15
+ },
+ "eglc": {
+  "c": 11,
+  "raw": "METAR EGLC 032350Z AUTO 10006KT 5000 BR BKN003 OVC006 11/10 Q1036",
+  "reports": 48,
+  "tenths": false,
+  "time": "2026-12-03T23:50Z",
+  "value": 11
+ },
+ "katl": {
+  "c": 17.2,
+  "raw": "METAR KATL 032152Z 12006KT 10SM BKN020 OVC038 17/13 A3022 RMK AO2 SLP235 BINOVC T01720128 $",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-03T21:52Z",
+  "value": 63
+ },
+ "kdal": {
+  "c": 18.3,
+  "raw": "METAR KDAL 032253Z 12006KT 10SM FEW075 SCT100 SCT250 18/15 A2982 RMK AO2 SLP093 T01830150",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-03T22:53Z",
+  "value": 65
+ },
+ "klga": {
+  "c": 13.3,
+  "raw": "METAR KLGA 031951Z 17007KT 10SM FEW090 FEW170 BKN250 13/04 A3019 RMK AO2 SLP224 T01330044",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-03T19:51Z",
+  "value": 56
+ },
+ "kmia": {
+  "c": 30.0,
+  "raw": "METAR KMIA 031853Z 09013KT 10SM SCT028 BKN033 30/23 A3012 RMK AO2 SLP201 T03000228 $",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-03T18:53Z",
+  "value": 86
+ },
+ "kord": {
+  "c": 15.0,
+  "raw": "METAR KORD 032051Z 13005KT 10SM BKN250 15/10 A3002 RMK AO2 SLP166 T01500100 55005",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-03T20:51Z",
+  "value": 59
+ },
  "rksi": {
   "c": 12,
   "raw": "METAR RKSI 022000Z 27004KT 200V310 5000 BR FEW006 BKN040 OVC080 12/12 Q1017 NOSIG",

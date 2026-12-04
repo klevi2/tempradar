@@ -1,0 +1,10 @@
+{
+ "rksi": {
+  "c": 11,
+  "raw": "METAR RKSI 040500Z 27008G21KT 230V320 9999 FEW030 SCT200 11/03 Q1023 NOSIG",
+  "reports": 48,
+  "tenths": false,
+  "time": "2026-12-04T05:00Z",
+  "value": 11
+ }
+}
