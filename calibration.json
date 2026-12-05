@@ -1,27 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-04T23:29Z",
+ "updated": "2026-12-05T18:22Z",
  "first_date": "2026-12-03",
  "last_date": "2026-12-04",
  "days": 2,
- "pending": 7,
+ "pending": 0,
  "min_cases": 20,
  "groups": {
   "all": {
-   "forecasts": 9,
+   "forecasts": 16,
    "bins": [
     {
      "range": [
       0.0,
       0.1
      ],
-     "cases": 23,
-     "hits": 5,
-     "predicted": 0.0378,
-     "observed": 0.2174,
+     "cases": 42,
+     "hits": 6,
+     "predicted": 0.0389,
+     "observed": 0.1429,
      "observed_95": [
-      0.0966,
-      0.419
+      0.0672,
+      0.2784
      ],
      "enough": true
     },
@@ -30,13 +30,13 @@
       0.1,
       0.2
      ],
-     "cases": 9,
+     "cases": 17,
      "hits": 1,
-     "predicted": 0.1511,
-     "observed": 0.1111,
+     "predicted": 0.1509,
+     "observed": 0.0588,
      "observed_95": [
-      0.0199,
-      0.435
+      0.0105,
+      0.2698
      ],
      "enough": false
     },
@@ -45,13 +45,13 @@
       0.2,
       0.3
      ],
-     "cases": 5,
-     "hits": 0,
-     "predicted": 0.2534,
-     "observed": 0.0,
+     "cases": 12,
+     "hits": 4,
+     "predicted": 0.2495,
+     "observed": 0.3333,
      "observed_95": [
-      0.0,
-      0.4345
+      0.1381,
+      0.6094
      ],
      "enough": false
     },
@@ -60,13 +60,13 @@
       0.3,
       0.4
      ],
-     "cases": 6,
-     "hits": 0,
-     "predicted": 0.3458,
-     "observed": 0.0,
+     "cases": 10,
+     "hits": 1,
+     "predicted": 0.3435,
+     "observed": 0.1,
      "observed_95": [
-      0.0,
-      0.3903
+      0.0179,
+      0.4042
      ],
      "enough": false
     },
@@ -75,13 +75,13 @@
       0.4,
       0.5
      ],
-     "cases": 5,
-     "hits": 3,
-     "predicted": 0.4609,
-     "observed": 0.6,
+     "cases": 8,
+     "hits": 4,
+     "predicted": 0.4542,
+     "observed": 0.5,
      "observed_95": [
-      0.2307,
-      0.8824
+      0.2152,
+      0.7848
      ],
      "enough": false
     },
@@ -105,13 +105,13 @@
       0.6,
       0.7
      ],
-     "cases": 1,
+     "cases": 2,
      "hits": 0,
-     "predicted": 0.6211,
+     "predicted": 0.618,
      "observed": 0.0,
      "observed_95": [
       0.0,
-      0.7935
+      0.6576
      ],
      "enough": false
     },
@@ -152,27 +152,27 @@
      "enough": false
     }
    ],
-   "brier": 0.9518,
+   "brier": 0.8671,
    "top1": {
-    "predicted": 0.4534,
-    "hit_rate": 0.3333,
-    "hits": 3
+    "predicted": 0.4325,
+    "hit_rate": 0.375,
+    "hits": 6
    },
    "top3": {
-    "predicted": 0.8916,
-    "hit_rate": 0.6667,
-    "hits": 6
+    "predicted": 0.8707,
+    "hit_rate": 0.8125,
+    "hits": 13
    },
    "consensus_error": {
     "F": {
-     "n": 5,
-     "bias": 1.32,
-     "mae": 2.68
+     "n": 10,
+     "bias": 1.28,
+     "mae": 2.24
     },
     "C": {
-     "n": 4,
-     "bias": 1.07,
-     "mae": 1.17
+     "n": 6,
+     "bias": 0.67,
+     "mae": 0.97
     }
    }
   },
@@ -346,35 +346,35 @@
    }
   },
   "noon": {
-   "forecasts": 1,
+   "forecasts": 8,
    "bins": [
     {
      "range": [
       0.0,
       0.1
      ],
-     "cases": 1,
-     "hits": 0,
-     "predicted": 0.0248,
-     "observed": 0.0,
+     "cases": 20,
+     "hits": 1,
+     "predicted": 0.0394,
+     "observed": 0.05,
      "observed_95": [
-      0.0,
-      0.7935
+      0.0089,
+      0.2361
      ],
-     "enough": false
+     "enough": true
     },
     {
      "range": [
       0.1,
       0.2
      ],
-     "cases": 1,
+     "cases": 9,
      "hits": 1,
-     "predicted": 0.1553,
-     "observed": 1.0,
+     "predicted": 0.1511,
+     "observed": 0.1111,
      "observed_95": [
-      0.2065,
-      1.0
+      0.0199,
+      0.435
      ],
      "enough": false
     },
@@ -383,11 +383,14 @@
       0.2,
       0.3
      ],
-     "cases": 0,
-     "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "cases": 7,
+     "hits": 4,
+     "predicted": 0.2467,
+     "observed": 0.5714,
+     "observed_95": [
+      0.2505,
+      0.8418
+     ],
      "enough": false
     },
     {
@@ -395,13 +398,13 @@
       0.3,
       0.4
      ],
-     "cases": 1,
-     "hits": 0,
-     "predicted": 0.3416,
-     "observed": 0.0,
+     "cases": 5,
+     "hits": 1,
+     "predicted": 0.3404,
+     "observed": 0.2,
      "observed_95": [
-      0.0,
-      0.7935
+      0.0362,
+      0.6245
      ],
      "enough": false
     },
@@ -410,13 +413,13 @@
       0.4,
       0.5
      ],
-     "cases": 1,
-     "hits": 0,
-     "predicted": 0.4783,
-     "observed": 0.0,
+     "cases": 4,
+     "hits": 1,
+     "predicted": 0.4519,
+     "observed": 0.25,
      "observed_95": [
-      0.0,
-      0.7935
+      0.0456,
+      0.6994
      ],
      "enough": false
     },
@@ -437,11 +440,14 @@
       0.6,
       0.7
      ],
-     "cases": 0,
+     "cases": 1,
      "hits": 0,
-     "predicted": null,
-     "observed": null,
-     "observed_95": null,
+     "predicted": 0.6149,
+     "observed": 0.0,
+     "observed_95": [
+      0.0,
+      0.7935
+     ],
      "enough": false
     },
     {
@@ -481,22 +487,27 @@
      "enough": false
     }
    ],
-   "brier": 1.0596,
+   "brier": 0.796,
    "top1": {
-    "predicted": 0.4783,
-    "hit_rate": 0.0,
-    "hits": 0
+    "predicted": 0.4146,
+    "hit_rate": 0.375,
+    "hits": 3
    },
    "top3": {
-    "predicted": 0.9752,
+    "predicted": 0.8602,
     "hit_rate": 1.0,
-    "hits": 1
+    "hits": 8
    },
    "consensus_error": {
+    "F": {
+     "n": 5,
+     "bias": 1.24,
+     "mae": 1.8
+    },
     "C": {
-     "n": 1,
-     "bias": 1.1,
-     "mae": 1.1
+     "n": 3,
+     "bias": 0.27,
+     "mae": 0.73
     }
    }
   },
@@ -641,52 +652,52 @@
  "stations": {
   "cyyz": {
    "unit": "C",
-   "forecasts": 1,
+   "forecasts": 2,
    "top1_hits": 0,
-   "bias": 3.2,
-   "mae": 3.2
+   "bias": 1.25,
+   "mae": 1.95
   },
   "eglc": {
    "unit": "C",
-   "forecasts": 1,
-   "top1_hits": 1,
-   "bias": 0.2,
-   "mae": 0.2
+   "forecasts": 2,
+   "top1_hits": 2,
+   "bias": 0.3,
+   "mae": 0.3
   },
   "katl": {
    "unit": "F",
-   "forecasts": 1,
-   "top1_hits": 1,
-   "bias": 1.6,
-   "mae": 1.6
+   "forecasts": 2,
+   "top1_hits": 2,
+   "bias": 0.1,
+   "mae": 1.5
   },
   "kdal": {
    "unit": "F",
-   "forecasts": 1,
+   "forecasts": 2,
    "top1_hits": 0,
-   "bias": -3.4,
-   "mae": 3.4
+   "bias": 0.15,
+   "mae": 3.55
   },
   "klga": {
    "unit": "F",
-   "forecasts": 1,
+   "forecasts": 2,
    "top1_hits": 0,
-   "bias": 2.7,
-   "mae": 2.7
+   "bias": 2.5,
+   "mae": 2.5
   },
   "kmia": {
    "unit": "F",
-   "forecasts": 1,
+   "forecasts": 2,
    "top1_hits": 0,
-   "bias": 2.7,
-   "mae": 2.7
+   "bias": 1.7,
+   "mae": 1.7
   },
   "kord": {
    "unit": "F",
-   "forecasts": 1,
-   "top1_hits": 0,
-   "bias": 3.0,
-   "mae": 3.0
+   "forecasts": 2,
+   "top1_hits": 1,
+   "bias": 1.95,
+   "mae": 1.95
   },
   "rksi": {
    "unit": "C",
