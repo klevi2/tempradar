@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "slot": "evening",
+ "date": "2026-12-20",
+ "posted_at": "2026-12-19T23:52:40Z",
+ "stations": [
+  {
+   "id": "katl",
+   "icao": "KATL",
+   "unit": "F",
+   "tz": "America/New_York",
+   "width": 2,
+   "parity": "even",
+   "consensus": 53.9,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 48,
+     "count": 1,
+     "p": 0.006211180124223602
+    },
+    {
+     "start": 50,
+     "count": 13,
+     "p": 0.08074534161490683
+    },
+    {
+     "start": 52,
+     "count": 37,
+     "p": 0.22981366459627328
+    },
+    {
+     "start": 54,
+     "count": 83,
+     "p": 0.515527950310559
+    },
+    {
+     "start": 56,
+     "count": 24,
+     "p": 0.14906832298136646
+    },
+    {
+     "start": 58,
+     "count": 3,
+     "p": 0.018633540372670808
+    }
+   ]
+  },
+  {
+   "id": "kord",
+   "icao": "KORD",
+   "unit": "F",
+   "tz": "America/Chicago",
+   "width": 2,
+   "parity": "even",
+   "consensus": 43.3,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 36,
+     "count": 1,
+     "p": 0.006211180124223602
+    },
+    {
+     "start": 38,
+     "count": 5,
+     "p": 0.031055900621118012
+    },
+    {
+     "start": 40,
+     "count": 37,
+     "p": 0.22981366459627328
+    },
+    {
+     "start": 42,
+     "count": 88,
+     "p": 0.546583850931677
+    },
+    {
+     "start": 44,
+     "count": 26,
+     "p": 0.16149068322981366
+    },
+    {
+     "start": 46,
+     "count": 4,
+     "p": 0.024844720496894408
+    }
+   ]
+  },
+  {
+   "id": "kdal",
+   "icao": "KDAL",
+   "unit": "F",
+   "tz": "America/Chicago",
+   "width": 2,
+   "parity": "even",
+   "consensus": 64.3,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 60,
+     "count": 4,
+     "p": 0.024844720496894408
+    },
+    {
+     "start": 62,
+     "count": 22,
+     "p": 0.13664596273291926
+    },
+    {
+     "start": 64,
+     "count": 43,
+     "p": 0.2670807453416149
+    },
+    {
+     "start": 66,
+     "count": 65,
+     "p": 0.40372670807453415
+    },
+    {
+     "start": 68,
+     "count": 27,
+     "p": 0.16770186335403728
+    }
+   ]
+  },
+  {
+   "id": "eglc",
+   "icao": "EGLC",
+   "unit": "C",
+   "tz": "Europe/London",
+   "width": 1,
+   "parity": "even",
+   "consensus": 8.7,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 7,
+     "count": 13,
+     "p": 0.08074534161490683
+    },
+    {
+     "start": 8,
+     "count": 89,
+     "p": 0.5527950310559007
+    },
+    {
+     "start": 9,
+     "count": 57,
+     "p": 0.35403726708074534
+    },
+    {
+     "start": 10,
+     "count": 2,
+     "p": 0.012422360248447204
+    }
+   ]
+  },
+  {
+   "id": "kmia",
+   "icao": "KMIA",
+   "unit": "F",
+   "tz": "America/New_York",
+   "width": 2,
+   "parity": "even",
+   "consensus": 70.8,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 66,
+     "count": 5,
+     "p": 0.031055900621118012
+    },
+    {
+     "start": 68,
+     "count": 10,
+     "p": 0.062111801242236024
+    },
+    {
+     "start": 70,
+     "count": 69,
+     "p": 0.42857142857142855
+    },
+    {
+     "start": 72,
+     "count": 70,
+     "p": 0.43478260869565216
+    },
+    {
+     "start": 74,
+     "count": 7,
+     "p": 0.043478260869565216
+    }
+   ]
+  },
+  {
+   "id": "klga",
+   "icao": "KLGA",
+   "unit": "F",
+   "tz": "America/New_York",
+   "width": 2,
+   "parity": "even",
+   "consensus": 42.5,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 38,
+     "count": 2,
+     "p": 0.012422360248447204
+    },
+    {
+     "start": 40,
+     "count": 24,
+     "p": 0.14906832298136646
+    },
+    {
+     "start": 42,
+     "count": 118,
+     "p": 0.7329192546583851
+    },
+    {
+     "start": 44,
+     "count": 17,
+     "p": 0.10559006211180125
+    }
+   ]
+  },
+  {
+   "id": "rksi",
+   "icao": "RKSI",
+   "unit": "C",
+   "tz": "Asia/Seoul",
+   "width": 1,
+   "parity": "even",
+   "consensus": 1.9,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 0,
+     "count": 15,
+     "p": 0.09316770186335403
+    },
+    {
+     "start": 1,
+     "count": 49,
+     "p": 0.30434782608695654
+    },
+    {
+     "start": 2,
+     "count": 62,
+     "p": 0.38509316770186336
+    },
+    {
+     "start": 3,
+     "count": 32,
+     "p": 0.19875776397515527
+    },
+    {
+     "start": 4,
+     "count": 3,
+     "p": 0.018633540372670808
+    }
+   ]
+  },
+  {
+   "id": "cyyz",
+   "icao": "CYYZ",
+   "unit": "C",
+   "tz": "America/Toronto",
+   "width": 1,
+   "parity": "even",
+   "consensus": 4.5,
+   "members": 161,
+   "buckets": [
+    {
+     "start": 3,
+     "count": 30,
+     "p": 0.18633540372670807
+    },
+    {
+     "start": 4,
+     "count": 81,
+     "p": 0.5031055900621118
+    },
+    {
+     "start": 5,
+     "count": 42,
+     "p": 0.2608695652173913
+    },
+    {
+     "start": 6,
+     "count": 8,
+     "p": 0.049689440993788817
+    }
+   ]
+  }
+ ]
+}
