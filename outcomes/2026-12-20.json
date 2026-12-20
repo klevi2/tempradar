@@ -1,0 +1,10 @@
+{
+ "rksi": {
+  "c": 1,
+  "raw": "METAR RKSI 200730Z 32008KT CAVOK 01/M09 Q1028 NOSIG",
+  "reports": 48,
+  "tenths": false,
+  "time": "2026-12-20T07:30Z",
+  "value": 1
+ }
+}
