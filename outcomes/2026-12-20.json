@@ -1,4 +1,60 @@
 {
+ "cyyz": {
+  "c": 6,
+  "raw": "METAR CYYZ 201900Z 26010G20KT 15SM FEW024 SCT150 BKN240 06/M00 A2976 RMK CF1AC3CI3 CF TR SLP085",
+  "reports": 24,
+  "tenths": false,
+  "time": "2026-12-20T19:00Z",
+  "value": 6
+ },
+ "eglc": {
+  "c": 9,
+  "raw": "METAR EGLC 201450Z AUTO 32011G23KT 280V360 9999 -RA OVC012 09/06 Q0996",
+  "reports": 48,
+  "tenths": false,
+  "time": "2026-12-20T14:50Z",
+  "value": 9
+ },
+ "katl": {
+  "c": 13.9,
+  "raw": "METAR KATL 202052Z 25005KT 10SM FEW200 BKN250 14/M04 A3010 RMK AO2 SLP195 T01391044 55018 $",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-20T20:52Z",
+  "value": 57
+ },
+ "kdal": {
+  "c": 18.9,
+  "raw": "METAR KDAL 201953Z 18007KT 10SM SCT032 19/11 A2994 RMK AO2 SLP137 T01890106",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-20T19:53Z",
+  "value": 66
+ },
+ "klga": {
+  "c": 7.2,
+  "raw": "METAR KLGA 210051Z 24009KT 10SM OVC100 07/M04 A2992 RMK AO2 SLP130 T00721039 $",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-21T00:51Z",
+  "value": 45
+ },
+ "kmia": {
+  "c": 21.1,
+  "raw": "METAR KMIA 202153Z 03005KT 10SM SCT055 OVC250 21/14 A3004 RMK AO2 SLP173 T02110144 $",
+  "reports": 24,
+  "tenths": true,
+  "time": "2026-12-20T21:53Z",
+  "value": 70
+ },
+ "kord": {
+  "c": 9.4,
+  "raw": "METAR KORD 201951Z 22008KT 10SM FEW120 FEW150 BKN250 09/01 A2970 RMK AO2 SLP060 T00940006 $",
+  "reports": 23,
+  "tenths": true,
+  "time": "2026-12-20T19:51Z",
+  "value": 49
+ },
  "rksi": {
   "c": 1,
   "raw": "METAR RKSI 200730Z 32008KT CAVOK 01/M09 Q1028 NOSIG",
